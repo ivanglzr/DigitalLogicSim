@@ -1,0 +1,153 @@
+{
+  "ProjectName": "INITIATION",
+  "DLSVersion_LastSaved": "2.1.6",
+  "DLSVersion_EarliestCompatible": "2.0.0",
+  "CreationTime": "2025-08-26T16:17:48.347+02:00",
+  "LastSaveTime": "2025-08-28T00:01:18.770+02:00",
+  "Prefs_MainPinNamesDisplayMode": 1,
+  "Prefs_ChipPinNamesDisplayMode": 1,
+  "Prefs_GridDisplayMode": 1,
+  "Prefs_Snapping": 0,
+  "Prefs_StraightWires": 0,
+  "Prefs_SimPaused": false,
+  "Prefs_SimTargetStepsPerSecond": 1000,
+  "Prefs_SimStepsPerClockTick": 250,
+  "AllCustomChipNames":[
+    "OR",
+    "XOR",
+    "NOT",
+    "AND",
+    "ADDER",
+    "4-BIT ADDER",
+    "ALU",
+    "NOR",
+    "SR LATCH",
+    "D LATCH",
+    "4-BIT REGISTER",
+    "D FLIP-FLOP",
+    "1-BIT REGISTER",
+    "8-BIT ADDER",
+    "INVERTER",
+    "8-OR"
+  ],
+  "StarredList":[
+    {
+      "Name":"IN/OUT",
+      "IsCollection":true
+    },
+    {
+      "Name":"MERGE/SPLIT",
+      "IsCollection":true
+    },
+    {
+      "Name":"AND",
+      "IsCollection":false
+    },
+    {
+      "Name":"NOT",
+      "IsCollection":false
+    },
+    {
+      "Name":"OR",
+      "IsCollection":false
+    },
+    {
+      "Name":"XOR",
+      "IsCollection":false
+    },
+    {
+      "Name":"NAND",
+      "IsCollection":false
+    },
+    {
+      "Name":"NOR",
+      "IsCollection":false
+    },
+    {
+      "Name":"ADDER",
+      "IsCollection":false
+    },
+    {
+      "Name":"4-BIT ADDER",
+      "IsCollection":false
+    },
+    {
+      "Name":"8-BIT ADDER",
+      "IsCollection":false
+    },
+    {
+      "Name":"ALU",
+      "IsCollection":false
+    },
+    {
+      "Name":"SR LATCH",
+      "IsCollection":false
+    },
+    {
+      "Name":"D LATCH",
+      "IsCollection":false
+    },
+    {
+      "Name":"D FLIP-FLOP",
+      "IsCollection":false
+    },
+    {
+      "Name":"1-BIT REGISTER",
+      "IsCollection":false
+    },
+    {
+      "Name":"4-BIT REGISTER",
+      "IsCollection":false
+    },
+    {
+      "Name":"INVERTER",
+      "IsCollection":false
+    },
+    {
+      "Name":"8-OR",
+      "IsCollection":false
+    }
+  ],
+  "ChipCollections":[
+    {
+      "Chips":["NAND","CLOCK","PULSE","KEY","3-STATE BUFFER"],
+      "IsToggledOpen":true,
+      "Name":"BASIC"
+    },
+    {
+      "Chips":["IN-1","IN-4","IN-8","OUT-1","OUT-4","OUT-8"],
+      "IsToggledOpen":false,
+      "Name":"IN/OUT"
+    },
+    {
+      "Chips":["8-4BIT","1-4BIT","1-8BIT","4-8BIT","4-1BIT","8-1BIT"],
+      "IsToggledOpen":true,
+      "Name":"MERGE/SPLIT"
+    },
+    {
+      "Chips":["BUS-1","BUS-4","BUS-8"],
+      "IsToggledOpen":true,
+      "Name":"BUS"
+    },
+    {
+      "Chips":["7-SEGMENT","DOT DISPLAY","RGB DISPLAY","LED"],
+      "IsToggledOpen":true,
+      "Name":"DISPLAY"
+    },
+    {
+      "Chips":["ROM 256×16"],
+      "IsToggledOpen":true,
+      "Name":"MEMORY"
+    },
+    {
+      "Chips":["BUZZER","OR","XOR","NOT","AND","ADDER","4-BIT ADDER","ALU","NOR","SR LATCH","D LATCH","D FLIP-FLOP","8-BIT ADDER"],
+      "IsToggledOpen":true,
+      "Name":"OTHER"
+    },
+    {
+      "Chips":["4-BIT REGISTER","1-BIT REGISTER"],
+      "IsToggledOpen":true,
+      "Name":"REGISTERS"
+    }
+  ]
+}
